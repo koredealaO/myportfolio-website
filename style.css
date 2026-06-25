@@ -1,0 +1,177 @@
+/* Next-Gen Custom Component Architecture */
+
+/* 1. Reset Smooth Anchoring */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+/* 2. Top Reading Indicator Bar */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+    width: 0%;
+    z-index: 100;
+    transition: width 0.1s ease-out;
+}
+
+/* 3. Skill Matrices Controls */
+.skill-tab {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    color: #475569;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.skill-tab:hover {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.skill-tab.active {
+    background-color: #581c87;
+    color: #ffffff;
+    border-color: #581c87;
+    box-shadow: 0 4px 6px -1px rgba(88, 28, 135, 0.2);
+}
+
+/* 4. Skill Cards Interactive Elevations */
+.skill-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: #e9d5ff;
+    box-shadow: 0 10px 15px -3px rgba(124, 58, 237, 0.05), 0 4px 6px -4px rgba(124, 58, 237, 0.05);
+}
+
+.icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    flex-shrink: 0;
+}
+
+/* 5. Fluid Responsive Timeline */
+@media (min-width: 768px) {
+    .timeline-item.left {
+        align-self: flex-start;
+        width: 50%;
+        padding-right: 3rem;
+        text-align: right;
+    }
+    .timeline-item.left .timeline-content {
+        align-items: flex-end;
+    }
+    .timeline-item.left .timeline-dot {
+        left: auto;
+        right: 0;
+        transform: translate(50%, 0);
+    }
+    .timeline-item.right {
+        align-self: flex-end;
+        width: 50%;
+        padding-left: 3rem;
+        margin-left: 50%;
+    }
+    .timeline-item.right .timeline-dot {
+        left: 0;
+        transform: translate(-50%, 0);
+    }
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 1.5rem;
+    left: 1rem;
+    width: 1rem;
+    height: 1rem;
+    background-color: #7c3aed;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    z-index: 10;
+    box-shadow: 0 0 0 4px #f3e8ff;
+}
+
+.timeline-content {
+    background-color: #ffffff;
+    padding: 1.75rem;
+    border-radius: 1.5rem;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02);
+    margin-left: 2.5rem;
+    transition: shadow 0.2s ease;
+}
+
+@media (min-width: 768px) {
+    .timeline-content {
+        margin-left: 0;
+    }
+}
+
+.timeline-content:hover {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* 6. Certification Grid Elements */
+.cert-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* 7. Footer Social Circles */
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 0.75rem;
+    color: #94a3b8;
+    transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+    color: #ffffff;
+    background-color: #6b21a8;
+    border-color: #9333ea;
+    transform: translateY(-2px);
+}
